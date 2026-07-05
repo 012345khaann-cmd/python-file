@@ -1,0 +1,25 @@
+Task 1.
+ Q1.What is a Python list?
+   A Python list is a built-in data structure that 
+   lets you store multiple items in a single variable.
+ Q2.Why do programmers use lists instead of creating many separate variables?
+ A.Programmers use lists instead of many separate variables because lists make code simpler,
+   more powerful, and easier to maintain.
+Q3.Write two real-life examples where lists can be used.
+A.Grocery list,Milk,Bread.
+Task 2.
+Q1. Ordered
+A.Ordered list of words:
+  a=["apple", "banana", "cherry"]
+
+
+
+
+
+Task 4.
+method       =              purpose
+append()     =              Adds an item to the end of the list.
+insert()     =              Squezes an item in at a specific spot.
+remove()     =              finds the frist item with that name delete it.
+pop   ()     =              removes the item at a specific position.
+len   ()     =              count the many item are curentily inside your list suitcase.
